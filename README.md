@@ -36,12 +36,11 @@ A passionate developer focused on building clean, efficient, and user-centric we
 
 ### 📈 GitHub Metrics & Consistency
 
-| My Daily Commit Streak Tracker |
-| :--- |
-| *(This section automatically populates as you push your daily DSA solutions and project code updates below!)* |
+| 🔥 My Coding Streak Tracker | 📊 My Overall Performance |
+| :---: | :---: |
+| [![Rutuja's Streak](https://streak-stats.demolab.com/?user=Rutuja1909-05&theme=tokyonight)](https://git.io/streak-stats) | [![Rutuja's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rutuja1909-05&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats) |
 
----
-
+_Note: The metric tracking widgets above dynamically reload every time a new commit is pushed to this profile._
 ### 🤝 Connect with Me
 Let's build something meaningful together, or talk tech!
 
